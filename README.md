@@ -17,5 +17,6 @@ Interactive visual guides for my 31-day training plan, made with [Archify](https
 | 08 | Django REST Framework + Swagger |
 | 09 | Cloud basics |
 | 10 | BigQuery, Snowflake and Databricks |
+| 11 | Final project: Expense Tracker API |
 
 Each page is a single HTML file that works offline in any browser.
